@@ -1,2 +1,21 @@
 # Spam-E-mail-Detection
-Spam E-mail Detection is a Python program used to identify unwanted or suspicious email messages.
+
+email = input("Enter your email message: ")
+
+spam_words = ["win", "prize", "free", "offer",
+              "money", "lottery", "claim"]
+
+email = email.lower()
+
+found = False
+
+for word in spam_words:
+    if word in email:
+        found = True
+        break
+
+if found:
+    print("Result: Spam Email")
+else:
+    print("Result: Not Spam Email")
+
